@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">klofi Translator</string>
+    <string name="access_desc">klofi screen ka TEXT parhta hai jab tum orb tap karo. Sirf text translate hota hai; OTP, number aur email khud mask ho jate hain. Images nahi parhi jatin.</string>
+    <string name="tagline">Pick mode • Screen overlay • Auto-live • Do-tarfa</string>
+    <string name="version">v3 PRO</string>
+    <string name="setup_title">SETUP</string>
+    <string name="btn_overlay">1  Display over other apps</string>
+    <string name="btn_access">2  Accessibility ON</string>
+    <string name="btn_start">3  BUBBLE START</string>
+    <string name="btn_stop">Bubble STOP</string>
+    <string name="setup_hint">Orb TAP = screen  •  Orb LONG-PRESS = Pick mode  •  Pick mein text par tap = sirf wahi</string>
+    <string name="translate_title">TRANSLATE</string>
+    <string name="dir_rom">Any → Roman Urdu</string>
+    <string name="dir_en">Roman Urdu → EN</string>
+    <string name="hint_input">Text paste karo…</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_translate">TRANSLATE</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_speak">Sun</string>
+    <string name="btn_share">Share</string>
+    <string name="learn_title">SIKHA DO — fuzzy match</string>
+    <string name="learn_hint">Pehle translate karo.</string>
+    <string name="btn_learn">Sikha do</string>
+    <string name="bubble_title">BUBBLE + PRIVACY</string>
+    <string name="lbl_size">Size</string>
+    <string name="lbl_opacity">Opacity</string>
+    <string name="cb_snap">Kinare se chipko</string>
+    <string name="cb_auto">AUTO-LIVE (screen badle to khud)</string>
+    <string name="cb_screen">Tarjuma screen par chipkao</string>
+    <string name="cb_copy">Jawab khud copy</string>
+    <string name="cb_orig">Original bhi dikhao</string>
+    <string name="cb_urdu">Urdu script bhi</string>
+    <string name="cb_caps">CAPS barqarar</string>
+    <string name="cb_redact">PRIVACY: OTP/number/email mask karo</string>
+    <string name="lbl_tone">Lehja</string>
+    <string name="gloss_title">GLOSSARY — safe replace</string>
+    <string name="hint_src">Asal</string>
+    <string name="hint_dst">Preferred</string>
+    <string name="btn_add">+ Add term</string>
+    <string name="hist_title">HISTORY</string>
+    <string name="hint_search">Search…</string>
+    <string name="btn_sort">Naye pehle</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_clear_hist">Clear</string>
+    <string name="data_title">DATA + DIAGNOSTICS</string>
+    <string name="btn_backup">Backup copy (JSON)</string>
+    <string name="btn_restore">Clipboard se restore</string>
+    <string name="btn_cache">Cache clear</string>
+    <string name="btn_diag">Diagnostic report copy</string>
+    <string name="footer">klofi v3 PRO • sirf text • DB device par • translate online jata hai</string>
+    <string name="panel_fix">Fix</string>
+    <string name="panel_pick">Pick</string>
+    <string name="panel_overlay">Screen par</string>
+    <string name="panel_stop">Band</string>
+    <string name="empty_hist">Koi record nahi.</string>
+    <string-array name="tones">
+        <item>Jaisa hai</item>
+        <item>Aap (izzat)</item>
+        <item>Tum (dosti)</item>
+    </string-array>
+</resources>
