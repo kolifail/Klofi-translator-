@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Klofi" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyn</item>
+        <item name="colorAccent">@color/mag</item>
+        <item name="colorControlActivated">@color/cyn</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:colorBackground">@color/ink</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:textColor">@color/txt</item>
+        <item name="android:textColorPrimary">@color/txt</item>
+        <item name="android:textColorSecondary">@color/mut</item>
+        <item name="android:textColorHint">@color/dim</item>
+    </style>
+</resources>
