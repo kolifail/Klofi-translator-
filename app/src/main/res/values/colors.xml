@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#070A14</color>
+    <color name="deep">#0B1020</color>
+    <color name="surf">#121A2E</color>
+    <color name="raise">#1A2440</color>
+    <color name="line">#26325A</color>
+    <color name="txt">#EEF3FF</color>
+    <color name="mut">#94A3C8</color>
+    <color name="dim">#64749B</color>
+    <color name="cyn">#22E8FF</color>
+    <color name="vio">#7C5CFF</color>
+    <color name="mag">#FF3D9A</color>
+    <color name="grn">#2FE08A</color>
+    <color name="amb">#FFB020</color>
+    <color name="red">#FF4D6D</color>
+</resources>
