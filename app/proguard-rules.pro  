@@ -1,0 +1,6 @@
+-keep class com.klofi.translator.ScreenReaderService { *; }
+-keep class com.klofi.translator.BubbleService { *; }
+-keep class com.klofi.translator.KlofiApp { *; }
+-keep class com.klofi.core.** { *; }
+-keepclassmembers class * extends android.app.Service { *; }
+-dontwarn org.jetbrains.annotations.**
